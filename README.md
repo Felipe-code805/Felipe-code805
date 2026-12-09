@@ -27,6 +27,5 @@ Atualmente dedico meu tempo a transformar lógica e arquitetura de software em s
 
 Busco oportunidades de **Estágio em Desenvolvimento de Software** ou **Desenvolvedor Back-End Júnior** para atuar na construção de APIs, regras de negócio e manipulação de dados.
 
-- **LinkedIn:** [linkedin.com/in/seu-usuario-aqui](
-www.linkedin.com/in/felipe-silva-38b47722b)
+- **LinkedIn:** [linkedin.com/in/felipe-silva-38b47722b](https://www.linkedin.com/in/felipe-silva-38b47722b)
 - **GitHub:** [github.com/Felipe-code805](https://github.com/Felipe-code805)
