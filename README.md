@@ -1,73 +1,31 @@
 # Felipe Miguel Silva
+**Desenvolvedor Back-End | Java • Python • MySQL • APIs REST**
 
-### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor Back-End em formação
+Estudante de Análise e Desenvolvimento de Sistemas (conclusão em dez/2027), com foco na construção de aplicações Back-End, automação de processos e modelagem de bancos de dados relacionais. 
 
-Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, com previsão de conclusão em 2027, e tenho interesse em desenvolvimento de software, especialmente na área Back-End.
+Atualmente dedico meu tempo a transformar lógica e arquitetura de software em sistemas funcionais, estruturando projetos práticos que vão desde aplicações CLI em Java até automações e ferramentas com Python.
 
-Atualmente, estou aprimorando meus conhecimentos em Java, Python e bancos de dados, buscando transformar o aprendizado teórico em projetos práticos e desenvolver soluções cada vez mais organizadas e funcionais.
+---
 
-## Sobre mim
+### Stack Principal
 
-- Estudante de Análise e Desenvolvimento de Sistemas.
-- Foco em desenvolvimento Back-End.
-- Experiência prática com projetos acadêmicos e pessoais.
-- Interesse em APIs, lógica de programação e bancos de dados.
-- Sempre buscando aprender novas tecnologias e melhorar minhas habilidades de desenvolvimento.
+- **Linguagens:** Java, Python
+- **Banco de Dados:** MySQL (Modelagem relacional e SQL)
+- **Conceitos & Integrações:** Programação Orientada a Objetos (POO), APIs REST
+- **Ferramentas & Ambiente:** Git, GitHub, Postman, VS Code, MySQL Workbench, Linux
 
-## Tecnologias e ferramentas
+---
 
-**Linguagens de programação**
+### Projetos em Destaque
 
-- Java
-- Python
-- JavaScript
+- **[Biblioteca Java](https://github.com/Felipe-code805/biblioteca-java):** Sistema CLI para gerenciamento de acervo de livros com operações completas de CRUD, regras de negócio encapsuladas e geração automática de IDs.
+- **[Sistema de Agendamento em Python](https://github.com/Felipe-code805/Sistema-de-Agendamento-em-Python):** Ferramenta para gestão e controle de horários com suporte a interface gráfica e via terminal.
 
-**Desenvolvimento Web**
+---
 
-- HTML
-- CSS
+### Objetivo & Contato
 
-**Banco de dados**
+Busco oportunidades de **Estágio em Desenvolvimento de Software** ou **Desenvolvedor Back-End Júnior** para atuar na construção de APIs, regras de negócio e manipulação de dados.
 
-- MySQL
-
-**Ferramentas**
-
-- Git
-- GitHub
-- Visual Studio Code
-- Postman
-
-## Projetos
-
-Utilizo projetos pessoais e acadêmicos para praticar programação, aplicar conceitos estudados e desenvolver minhas habilidades técnicas.
-
-Alguns dos projetos que desenvolvi incluem:
-
-- **Biblioteca Java:** sistema de gerenciamento de livros com operações de cadastro, consulta, edição e exclusão.
-- **Calculadora Java:** aplicação de terminal com operações matemáticas e validação de entradas.
-- **Sistema de Agendamento em Python:** gerenciamento de agendamentos com interface gráfica e interface via terminal.
-
-Confira meus repositórios para acompanhar minha evolução e conhecer os detalhes de cada projeto.
-
-## Formação e aprendizado
-
-**Curso:** Análise e Desenvolvimento de Sistemas  
-**Previsão de conclusão:** 2027
-
-Atualmente, mantenho meus estudos voltados ao aprimoramento da lógica de programação, Java, desenvolvimento Back-End e bancos de dados relacionais.
-
-## Objetivo profissional
-
-Busco oportunidades de estágio ou desenvolvimento júnior na área de software, especialmente em Back-End, para aplicar meus conhecimentos, colaborar com equipes e evoluir como desenvolvedor.
-
-## Contato
-
-- **GitHub:** [Felipe-code805](https://github.com/Felipe-code805)
-- **LinkedIn:** [Meu perfil profissional](www.linkedin.com/in/felipe-silva-38b47722b)
-
-## Meu currículo
-
-Quer conhecer melhor minha formação, minhas habilidades e minha trajetória profissional?
-
-**[Acesse meu currículo desenvolvido com HTML e CSS](https://github.com/Felipe-code805/Meu_Curriculo)**
+- **LinkedIn:** [linkedin.com/in/seu-usuario-aqui](https://www.linkedin.com/in/seu-usuario-aqui)
+- **GitHub:** [github.com/Felipe-code805](https://github.com/Felipe-code805)
